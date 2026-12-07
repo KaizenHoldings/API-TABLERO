@@ -8,7 +8,7 @@ services:
     build: .
     container_name: bi-data-gateway
     ports:
-      - "6000:8000"
+      - "${APP_PORT:-8000}:${APP_PORT:-8000}"
     env_file:
       - .env
     volumes:
