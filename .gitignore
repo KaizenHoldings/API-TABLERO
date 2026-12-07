@@ -1,0 +1,26 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Logs y temporales
+*.log
+*.tmp
+
+# IDEs / Sistema
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,13 @@
+queries:
+  CREDITO_2K12:
+    file: queries/CREDITO_2K12.sql
+    description: "TABLA DE CREDITOS"
+  DEVOLUCIONES_2K12:
+    file: queries/DEVOLUCIONES_2K12.sql
+    description: "TABLA DE DEVOLUCIONES"
+  FACTURAS_2K12:
+    file: queries/FACTURAS_2K12.sql
+    description: "TABLA DE FACTURAS"
+  NOTA_2K12:
+    file: queries/NOTA_2K12.sql
+    description: "TABLA DE NOTAS"
