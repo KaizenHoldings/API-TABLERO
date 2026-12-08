@@ -28,7 +28,8 @@ LEFT JOIN saCliente CL ON D.CO_CLI = CL.CO_CLI
 LEFT JOIN SAVENDEDOR V ON D.CO_VEN = V.CO_VEN
 LEFT JOIN saTipoCliente t ON CL.tip_cli = t.tip_cli
 LEFT JOIN saSegmento se ON CL.co_seg = se.co_seg
-left join OPENQUERY( SRV_REMOTE,  'select * from EMP014_A.dbo.tasa_bi') tb on D.fec_emis = tb.fecha
+left join OPENQUERY( SRV_REMOTE,  'select * from EMP014_A.dbo.tasa_bi') tb on CONVERT(DATE,D.fec_emis) = tb.fecha
+
 WHERE d.anulado = 0 
   AND D.co_tipo_doc in ('N/CR', 'N/DB')
   AND (UPPER(d.observa) like '%DEVOL%'
@@ -65,7 +66,7 @@ LEFT JOIN saCliente CL ON D.CO_CLI = CL.CO_CLI
 LEFT JOIN SAVENDEDOR V ON D.CO_VEN = V.CO_VEN
 LEFT JOIN saTipoCliente t ON CL.tip_cli = t.tip_cli
 LEFT JOIN saSegmento se ON CL.co_seg = se.co_seg
-left join OPENQUERY( SRV_REMOTE,  'select * from EMP014_A.dbo.tasa_bi') tb on D.fec_emis = tb.fecha
+left join OPENQUERY( SRV_REMOTE,  'select * from EMP014_A.dbo.tasa_bi') tb on CONVERT(DATE,D.fec_emis) = tb.fecha
 WHERE d.anulado = 0 
   AND D.FEC_EMIS > '2026-01-01'
   AND D.co_tipo_doc in ('N/CR', 'N/DB')
@@ -124,7 +125,7 @@ LEFT JOIN saCliente CL ON D.CO_CLI = CL.CO_CLI
 LEFT JOIN SAVENDEDOR V ON D.CO_VEN = V.CO_VEN
 LEFT JOIN saTipoCliente t ON CL.tip_cli = t.tip_cli
 LEFT JOIN saSegmento se ON CL.co_seg = se.co_seg
-left join OPENQUERY( SRV_REMOTE,  'select * from EMP014_A.dbo.tasa_bi') tb on D.fec_emis = tb.fecha
+left join OPENQUERY( SRV_REMOTE,  'select * from EMP014_A.dbo.tasa_bi') tb on CONVERT(DATE,D.fec_emis) = tb.fecha
 
 WHERE d.anulado = 0  
   AND D.co_tipo_doc in ('GIRO')
@@ -185,7 +186,7 @@ LEFT JOIN saCliente CL ON D.CO_CLI = CL.CO_CLI
 LEFT JOIN SAVENDEDOR V ON D.CO_VEN = V.CO_VEN
 LEFT JOIN saTipoCliente t ON CL.tip_cli = t.tip_cli
 LEFT JOIN saSegmento se ON CL.co_seg = se.co_seg
-left join OPENQUERY( SRV_REMOTE,  'select * from EMP014_A.dbo.tasa_bi') tb on D.fec_emis = tb.fecha
+left join OPENQUERY( SRV_REMOTE,  'select * from EMP014_A.dbo.tasa_bi') tb on CONVERT(DATE,D.fec_emis) = tb.fecha
 WHERE d.anulado = 0  
   AND D.co_tipo_doc in ('N/CR', 'N/DB')
   AND (UPPER(d.observa) NOT LIKE '%DEVOL%'

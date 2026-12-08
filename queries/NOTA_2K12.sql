@@ -58,7 +58,7 @@ FROM saNotaEntregaVentaReng R
 	 LEFT JOIN saAlmacen al ON  r.co_alma = al.co_alma
 	 LEFT JOIN saTipoCliente t ON cl.tip_cli = t.tip_cli 
 	 lEFT JOIN OPENQUERY( SRV_REMOTE,  'SELECT * FROM emp009_a.dbo.KEY_PR') k ON R.CO_ART = k.CODIGO_PROFIT
-	 left join OPENQUERY( SRV_REMOTE,  'select * from EMP014_A.dbo.tasa_bi') tb on f.fec_emis = tb.fecha
+	 left join OPENQUERY( SRV_REMOTE,  'select * from EMP014_A.dbo.tasa_bi') tb on CONVERT(DATE,f.fec_emis) = tb.fecha
 	 left join saSegmento se on cl.co_seg = se.co_seg
          left join saTipoCliente x on cl.tip_cli = x.tip_cli
 WHERE f.anulado = 0 AND r.pendiente > 0

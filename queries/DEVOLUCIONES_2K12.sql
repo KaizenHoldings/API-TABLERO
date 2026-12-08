@@ -79,7 +79,7 @@ FROM           saDevolucionClienteReng R
 			   LEFT JOIN OPENQUERY( SRV_REMOTE,  'SELECT * FROM emp009_a.dbo.KEY_PR') k ON R.CO_ART = k.CODIGO_PROFIT
 	           left join saSegmento se on cl.co_seg = se.co_seg
                left join saTipoCliente x on cl.tip_cli = x.tip_cli
-			   left join OPENQUERY( SRV_REMOTE,  'select * from EMP014_A.dbo.tasa_bi') tb on f.fec_emis = tb.fecha
+			   left join OPENQUERY( SRV_REMOTE,  'select * from EMP014_A.dbo.tasa_bi') tb on CONVERT(DATE,f.fec_emis) = tb.fecha
 
 
 
