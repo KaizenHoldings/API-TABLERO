@@ -18,6 +18,10 @@ app = FastAPI(
 app.add_middleware(GZipMiddleware, minimum_size=1000)
 
 
+@app.get("/")
+def root():
+    return {"status": "ok"}
+
 @app.get("/health", tags=["Health"])
 def health_check():
     return {"status": "ok"}
