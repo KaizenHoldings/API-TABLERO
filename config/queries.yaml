@@ -11,3 +11,18 @@ queries:
   NOTA_2K12:
     file: queries/NOTA_2K12.sql
     description: "TABLA DE NOTAS"
+  COSTO_PRODUCCION_2K12:
+    file: queries/COSTO_PRODUCCION_2K12.sql
+    description: "COSTOS DE PRODUCCION"
+  CLIENTES_2K12:
+    file: queries/CLIENTES_2K12.sql
+    description: "MAESTRO DE CLIENTES"
+  LISTAS_PRECIOS_2K12:
+    file: queries/LISTAS_PRECIOS_2K12.sql
+    description: "LISTA DE PRECIOS"
+  COSTO_2K12:
+    file: queries/COSTO_2K12.sql
+    description: "COSTOS"
+  COSTOLOTE_2K12:
+    file: queries/COSTOLOTE_2K12.sql
+    description: "COSTOS LOTE"
