@@ -1,6 +1,7 @@
 
 
 
+
 SELECT distinct
     'FACT' AS TIPO_DOC,
     R.doc_num, 
@@ -68,6 +69,7 @@ ISNULL(
                 WHEN 'BOLSON' THEN R.total_art
             END 
     END AS NUMERO_CAJAS1,
+    case when k.kilos is null then 0 else k.kilos end as TOTAL_KILOS,
     se.seg_des as CANAL,
 	x.des_tipo as LISTA_PRECIO,
 	r.lote_asignado,
